@@ -3,7 +3,7 @@
 <h3 align="center">Data Specialist | Transformando dados em decisão</h3>
 
 <p align="center">
-  📊 Data Specialist na <strong>Novo Atacarejo</strong> &nbsp;|&nbsp;
+  📊 Data Specialist no <strong>Novo Atacarejo</strong> &nbsp;|&nbsp;
   📍 Recife, PE - Brasil &nbsp;|&nbsp;
   🚀 Em trilha para Data Engineer
 </p>
