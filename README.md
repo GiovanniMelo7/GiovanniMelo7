@@ -1,11 +1,15 @@
 <h1 align="center">Olá, eu sou o Giovanni 👋</h1>
 
-<h3 align="center">Data Specialist | Transformando dados em decisão</h3>
+<h3 align="center">Data Specialist | Data Engineer | Data Architect</h3>
+
+<p align="center">
+  🚀 Engenharia e Arquitetura de Dados | Transformando dados em soluções escaláveis
+</p>
 
 <p align="center">
   📊 Data Specialist no <strong>Novo Atacarejo</strong> &nbsp;|&nbsp;
   📍 Recife, PE - Brasil &nbsp;|&nbsp;
-  🚀 Em trilha para Data Engineer
+  🎓 Certificado em Engenharia e Arquitetura de Dados
 </p>
 
 <p align="center">
@@ -21,21 +25,23 @@
 
 ### 🧭 Sobre mim
 
-- 🔭 Atuo como **Data Specialist**, com trajetória iniciada como Database Analyst
-- 🏢 Hoje construo e mantenho soluções de dados na **Novo Atacarejo**
-- 📈 Trabalho no dia a dia com **Microsoft Fabric**, **Power BI** (DAX, Power Query, RLS) e **Oracle PL/SQL**
-- 🎯 Sigo uma trilha de estudos estruturada rumo a uma posição de **Data Engineer**, cobrindo Git/Docker, Databricks, AWS, Kafka, dbt/Airflow e Data Mesh
-- 🎓 Pós-graduado em BI, Big Data, Analytics e Gestão de TI
-- 🌱 Atualmente aprofundando conhecimentos em **Engenharia e Arquitetura de Dados com IA**
+- 🔭 Atuo como **Data Specialist**, com trajetória iniciada como Database Analyst.
+- 🏢 Construo e mantenho soluções de dados no **Novo Atacarejo**.
+- 🎓 Certificado em **Engenharia de Dados e Arquitetura de Dados**.
+- 📈 Experiência com **Microsoft Fabric**, **Power BI** (DAX, Power Query e RLS) e **Oracle PL/SQL**.
+- 🏗️ Foco em engenharia, arquitetura, integração, transformação e modelagem de dados para soluções analíticas escaláveis.
+- ☁️ Aprofundando conhecimentos em tecnologias de nuvem, processamento distribuído, automação de pipelines e plataformas modernas de dados.
+- 🤖 Explorando o potencial da **Inteligência Artificial aplicada à Engenharia e Arquitetura de Dados**.
 
 ---
 
 ### 🛠️ Stack & Ferramentas
 
-- **BI & Dados:** Microsoft Fabric, Power BI (DAX, Power Query, RLS)
+- **BI & Analytics:** Microsoft Fabric, Power BI, DAX, Power Query, RLS
 - **Banco de Dados:** Oracle PL/SQL, SQL, PostgreSQL
 - **Engenharia de Dados:** Python, Apache Kafka, PySpark, AWS S3, Pentaho/PDI
-- **Versionamento:** Git
+- **Arquitetura de Dados:** Modelagem de Dados, Data Warehouse, ETL/ELT e integração de dados
+- **Versionamento:** Git, GitHub
 
 ---
 
@@ -48,5 +54,5 @@
 ---
 
 <p align="center">
-  <em>Aberto a conversas sobre dados, BI e engenharia de dados 🚀</em>
+  <em>Conectando engenharia, arquitetura e inteligência de dados para transformar informação em valor. 🚀</em>
 </p>
