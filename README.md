@@ -62,16 +62,98 @@ Projeto aplicado com dados históricos públicos de sinistros de trânsito, com 
 
 ---
 
-## 🎯 Foco de desenvolvimento
+## 🎯 Foco de desenvolvimento | Roadmap 2027–2029
 
-Atualmente, meus estudos estão direcionados a:
+Plano de evolução profissional de três anos, com foco em Inteligência Artificial, Engenharia de Dados, Cloud, Arquitetura de Dados e liderança técnica.
 
-- Evolução em Python aplicado à Engenharia de Dados.
+### 🟢 2027 — Inteligência Artificial e Engenharia de Dados
+
+**Inteligência Artificial**
+
+- Claude, Claude Code e Claude Projects.
+- Google Antigravity e desenvolvimento orientado a agentes.
+- ChatGPT aplicado à produtividade e Engenharia de Dados.
+- Agentes de IA, RAG e MCP.
+- Automação de processos e desenvolvimento assistido por IA.
+
+**Engenharia de Dados**
+
+- Python aplicado à Engenharia de Dados.
 - Apache Spark e PySpark.
-- Arquiteturas Lakehouse e padrões de processamento.
-- Orquestração, monitoramento e qualidade de pipelines.
-- Cloud e serviços de dados.
-- Governança, segurança e arquitetura de plataformas.
+- Arquitetura Medalhão (Bronze, Silver e Gold).
+- Pipelines ETL/ELT e integração de dados.
+- Git, GitHub e práticas de desenvolvimento.
+
+**Certificações prioritárias**
+
+- PL-300 — Power BI Data Analyst.
+- AZ-900 — Azure Fundamentals.
+- DP-700 — Fabric Data Engineer Associate.
+- AZ-104 — Azure Administrator Associate.
+- GitHub Foundations / GitHub Certifications.
+
+### 🔵 2028 — Cloud e Engenharia de Dados Avançada
+
+**Cloud e Plataformas**
+
+- Microsoft Azure e arquitetura de soluções.
+- Google Cloud Platform.
+- AWS (conforme relevância profissional).
+- Microsoft Fabric e Databricks.
+- Snowflake e ambientes Lakehouse.
+
+**Engenharia de Dados Avançada**
+
+- Apache Kafka e processamento de dados em streaming.
+- dbt e transformação de dados.
+- Apache Airflow e orquestração.
+- Terraform e Infrastructure as Code.
+- Kubernetes e containers.
+- Arquiteturas distribuídas e multicloud.
+
+**Certificações prioritárias**
+
+- AZ-305 — Azure Solutions Architect Expert.
+- Databricks Data Engineer Associate.
+- DP-600 — Fabric Analytics Engineer Associate.
+- Google Cloud Professional Data Engineer.
+- SnowPro Core.
+- dbt Certification.
+- Terraform Associate.
+- Confluent / Kafka.
+- CKA — Kubernetes.
+
+### 🟣 2029 — Arquitetura de Dados e Liderança Técnica
+
+**Arquitetura e Estratégia**
+
+- Arquitetura corporativa de dados.
+- Data Mesh e Data Products.
+- System Design e sistemas distribuídos.
+- Governança, qualidade e linhagem de dados.
+- Segurança e arquitetura de dados.
+- FinOps e otimização de custos em Cloud.
+- Inteligência Artificial aplicada a plataformas corporativas.
+
+**Liderança e Gestão**
+
+- Estratégia e governança de dados.
+- Tomada de decisão arquitetural.
+- Liderança técnica e gestão de equipes.
+- Planejamento e evolução de plataformas de dados.
+- Documentação e padrões arquiteturais.
+
+**Certificações e especializações**
+
+- CDMP — Certified Data Management Professional.
+- Databricks Data Engineer Professional.
+- Especializações em arquitetura, governança e gestão de dados.
+
+**Projeto de conclusão (Capstone)**
+
+Desenvolvimento de uma arquitetura corporativa de dados ponta a ponta, integrando Engenharia de Dados, Cloud, governança, segurança, processamento distribuído e Inteligência Artificial.
+
+**Objetivo profissional:** consolidar minha atuação como Engenheiro de Dados, evoluindo progressivamente para Arquitetura de Dados e liderança técnica, com capacidade de projetar, implementar e orientar soluções modernas, escaláveis e governadas.
 
 ---
 
@@ -84,4 +166,6 @@ Atualmente, meus estudos estão direcionados a:
 
 ---
 
-*Aberto a trocar experiências sobre Engenharia de Dados, Microsoft Fabric, BI e arquitetura de dados.*
+<p align="center">
+  <em>Aberto a trocar experiências sobre Engenharia de Dados, Microsoft Fabric, BI e arquitetura de dados.</em>
+</p>
