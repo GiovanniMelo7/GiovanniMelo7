@@ -1,6 +1,6 @@
 # Olá, eu sou Giovanni Melo 👋
 
-### Data Specialist | Data Engineering | Microsoft Fabric | SQL/PLSQL (Oracle)
+### Data Specialist | Data Engineering | Microsoft Fabric | SQL/PLSQL
 
 **Transformando dados em soluções confiáveis, escaláveis e orientadas a resultados.**
 
@@ -111,9 +111,6 @@ Projeto aplicado desenvolvido com dados públicos da CTTU Recife, com o objetivo
 - Estatística para Análise de Dados — Xperiun (9h).
 - Storytelling e Visualização de Dados 2.0 — Xperiun (8h).
 
-**Inteligência Artificial**
-- Desvendando o Claude: IA como Copiloto de Trabalho — Xperiun.
-
 ---
 
 ## 🏅 Reconhecimentos na comunidade Xperiun
@@ -174,11 +171,13 @@ Meu plano de desenvolvimento está estruturado em três grandes etapas:
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=GiovanniMelo7&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true)
+<img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=GiovanniMelo7&theme=tokyonight" alt="GitHub Stats"/>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=GiovanniMelo7&layout=compact&theme=tokyonight&hide_border=true)
+<img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=GiovanniMelo7&theme=tokyonight" alt="Top Languages"/>
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=GiovanniMelo7&theme=tokyonight&hide_border=true)
+<img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=GiovanniMelo7&theme=tokyonight" alt="GitHub Profile Details"/>
+
+<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=GiovanniMelo7&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 
 </div>
 
