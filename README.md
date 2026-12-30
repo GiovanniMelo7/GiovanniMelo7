@@ -1,9 +1,8 @@
-
 # Olá, eu sou Giovanni Melo 👋
 
-### Engenharia de Dados | Microsoft Fabric | BI & Analytics
+### Data Specialist | Data Engineering | Microsoft Fabric | SQL/PLSQL (Oracle)
 
-**Transformando dados em soluções confiáveis para apoiar decisões de negócio.**
+**Transformando dados em soluções confiáveis, escaláveis e orientadas a resultados.**
 
 📍 Recife, Pernambuco, Brasil
 
@@ -15,13 +14,15 @@
 
 ## 👨‍💻 Sobre mim
 
-Sou profissional de Dados e atuo como **Especialista de Dados no Novo Atacarejo**, com experiência em Business Intelligence, integração de dados, desenvolvimento de processos ETL e administração e arquitetura de ambientes analíticos.
+Sou **Especialista de Dados no Novo Atacarejo**, com experiência em Business Intelligence, integração de dados, desenvolvimento de processos ETL/ELT, modelagem e administração de ambientes analíticos.
 
-No dia a dia, trabalho com **Microsoft Fabric, Power BI, Oracle SQL/PLSQL e Pentaho Data Integration (PDI)**, atuando na integração de fontes, modelagem de dados, construção de modelos semânticos, governança e otimização de soluções analíticas.
+Atuo com **Microsoft Fabric, Power BI, Oracle SQL/PLSQL e Pentaho Data Integration (PDI)**, trabalhando na integração de fontes, construção de modelos semânticos, governança, segurança e otimização de soluções de dados.
 
-Estou direcionando minha carreira para **Engenharia de Dados**, aprofundando conhecimentos em Python, processamento distribuído e arquiteturas modernas de dados. Também tenho interesse em arquitetura de plataformas, qualidade, segurança e governança de dados.
+Sou pós-graduado em **Engenharia e Arquitetura de Dados com Inteligência Artificial pela XP Educação**, com formação complementar em Business Intelligence, Big Data & Analytics e Gestão da Tecnologia da Informação.
 
-Sou pós-graduado em Engenharia e Arquitetura de Dados com IA pela XP Educação, com formação complementar em Business Intelligence, Big Data & Analytics e Gestão da Tecnologia da Informação.
+Atualmente, direciono minha evolução profissional para **Engenharia de Dados e Arquitetura de Dados**, aprofundando conhecimentos em Python, Spark, Cloud, processamento distribuído e arquiteturas modernas.
+
+Tenho interesse especial em construir plataformas de dados confiáveis, escaláveis, automatizadas e preparadas para aplicações de Inteligência Artificial.
 
 ---
 
@@ -29,131 +30,157 @@ Sou pós-graduado em Engenharia e Arquitetura de Dados com IA pela XP Educação
 
 ### Experiência profissional
 
-- **Plataformas e BI:** Microsoft Fabric, Power BI, DAX, Power Query, DAX Studio e RLS.
-- **Integração e ETL:** Pentaho Data Integration (PDI), ETL/ELT e integração de fontes heterogêneas.
-- **Bancos de dados:** Oracle, SQL e PL/SQL.
-- **Modelagem e governança:** modelagem relacional e dimensional, Data Warehouse, documentação, segurança e qualidade de dados.
-- **Versionamento e desenvolvimento:** Git, GitHub e VS Code.
+![Microsoft Fabric](https://img.shields.io/badge/Microsoft_Fabric-742774?style=for-the-badge&logo=microsoftfabric&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white)
+![Pentaho](https://img.shields.io/badge/Pentaho_PDI-005A9C?style=for-the-badge&logoColor=white)
 
-### Conhecimentos desenvolvidos em estudos e projetos
+- **BI e Analytics:** Power BI, DAX, Power Query, DAX Studio e RLS.
+- **Engenharia e integração:** Pentaho PDI, ETL/ELT e integração de fontes.
+- **Banco de dados:** Oracle SQL, PL/SQL e consultas avançadas.
+- **Modelagem:** modelos relacionais, dimensionais e Data Warehouse.
+- **Governança:** documentação, segurança, qualidade e administração de dados.
+- **Desenvolvimento:** Git, GitHub e VS Code.
 
-- **Python:** conhecimentos básicos e aplicação em projetos.
-- **Spark / PySpark:** estudos e projetos práticos.
-- **PostgreSQL:** utilização em projeto aplicado de Engenharia de Dados.
-- **Cloud:** estudos sobre plataformas e serviços de nuvem.
+### Estudos e projetos práticos
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+- Python aplicado à manipulação e transformação de dados.
+- Spark e PySpark: estudos e aplicações práticas.
+- PostgreSQL: utilização em projetos de Engenharia de Dados.
+- Docker: ambientes de desenvolvimento e bancos de dados.
+- Cloud: estudos de arquitetura e serviços de nuvem.
 
 ---
 
-## 🚀 Projeto em destaque
+## 🚀 Projetos em destaque
 
 ### Engenharia e Arquitetura de Dados — Análise de Sinistros de Trânsito no Recife
 
-Projeto aplicado com dados históricos públicos de sinistros de trânsito, com o objetivo de construir um fluxo de dados organizado em camadas e disponibilizar informações para análise.
+Projeto aplicado desenvolvido com dados públicos da CTTU Recife, com o objetivo de construir uma solução de Engenharia de Dados para organizar, transformar e disponibilizar informações sobre sinistros de trânsito.
 
-**Principais componentes:**
+**Arquitetura e tecnologias:**
 
-- Arquitetura Medalhão: **Bronze, Silver e Gold**.
-- Ingestão, tratamento e transformação de dados com Python.
-- Modelagem dimensional e estruturação de Data Warehouse em PostgreSQL.
-- Dashboard analítico desenvolvido em Streamlit.
+- Arquitetura Medalhão: Bronze, Silver e Gold.
+- Ingestão e transformação de dados com Python.
+- PostgreSQL e modelagem dimensional.
+- Estruturação de Data Warehouse.
+- Dashboard analítico com Streamlit.
 - Validações de qualidade, integridade e unicidade.
 
-**Resultado de validação:** a tabela `gold.fato_sinistros` apresentou **72.255 registros**, **72.255 chaves distintas** e **nenhuma duplicidade**.
+**Resultados de qualidade:**
+
+| Indicador | Resultado |
+|---|---:|
+| Registros na tabela Gold | 72.255 |
+| Chaves distintas | 72.255 |
+| Duplicidades | 0 |
+
+**Objetivo:** demonstrar a aplicação de conceitos de Engenharia e Arquitetura de Dados em um cenário real, desde a ingestão até a disponibilização analítica.
 
 ---
 
-## 🎯 Foco de desenvolvimento | Roadmap 2027–2029
+## 🎓 Formação e certificações selecionadas
 
-Plano de evolução profissional de três anos, com foco em Inteligência Artificial, Engenharia de Dados, Cloud, Arquitetura de Dados e liderança técnica.
+### Formação acadêmica
+
+- Pós-graduação em Engenharia e Arquitetura de Dados com IA — XP Educação.
+- Pós-graduação em Business Intelligence, Big Data & Analytics.
+- Pós-graduação em Gestão da Tecnologia da Informação.
+- Graduação em Engenharia de Produção.
+
+### Certificações e cursos relevantes
+
+**Engenharia e Arquitetura de Dados**
+- Data Analyst Professional — Xperiun (93h).
+- Fundamentos Microsoft Fabric — Xperiun (12h).
+- Banco de Dados e Linguagem SQL — Xperiun (35h).
+- Governança e Arquitetura de Dados — Xperiun.
+
+**BI, Modelagem e Analytics**
+- Power BI Fundamentals — Xperiun (35h).
+- Modelagem de Dados Avançado — Xperiun (7h).
+- Linguagem DAX Avançado — Xperiun (11h).
+- Power Query Avançado — Xperiun (7h).
+- Estatística para Análise de Dados — Xperiun (9h).
+- Storytelling e Visualização de Dados 2.0 — Xperiun (8h).
+
+**Inteligência Artificial**
+- Desvendando o Claude: IA como Copiloto de Trabalho — Xperiun.
+
+---
+
+## 🏅 Reconhecimentos na comunidade Xperiun
+
+Além das certificações e cursos, participo ativamente da comunidade de aprendizagem Xperiun, acumulando conquistas relacionadas à evolução técnica, participação e compartilhamento de conhecimento.
+
+Alguns reconhecimentos:
+
+- **Arquiteto de Soluções:** publicação de três projetos no portfólio.
+- **Arquiteto do Conhecimento:** conclusão de dez cursos.
+- **Doutor em Análise:** aprovação em dez avaliações.
+- **Guardião da Sabedoria:** conclusão de 25 cursos.
+- **Desbravador de Projetos:** publicação de projetos no portfólio.
+- **Desafiador Mestre:** participação em 25 desafios.
+- **Primeira Solução:** reconhecimento por contribuição à comunidade.
+
+---
+
+## 🎯 Evolução profissional | Roadmap 2027–2029
+
+Meu plano de desenvolvimento está estruturado em três grandes etapas:
 
 ### 🟢 2027 — Inteligência Artificial e Engenharia de Dados
 
-**Inteligência Artificial**
-
-- Claude, Claude Code e Claude Projects.
-- Google Antigravity e desenvolvimento orientado a agentes.
-- ChatGPT aplicado à produtividade e Engenharia de Dados.
-- Agentes de IA, RAG e MCP.
-- Automação de processos e desenvolvimento assistido por IA.
-
-**Engenharia de Dados**
-
-- Python aplicado à Engenharia de Dados.
+- Inteligência Artificial aplicada ao desenvolvimento e à produtividade.
+- Python e processamento de dados.
 - Apache Spark e PySpark.
-- Arquitetura Medalhão (Bronze, Silver e Gold).
-- Pipelines ETL/ELT e integração de dados.
-- Git, GitHub e práticas de desenvolvimento.
+- Pipelines ETL/ELT.
+- Microsoft Fabric e arquitetura Medalhão.
+- Git, GitHub e boas práticas de desenvolvimento.
+- Azure e fundamentos de Cloud.
 
-**Certificações prioritárias**
+### 🟢 2028 — Cloud e Engenharia de Dados Avançada
 
-- PL-300 — Power BI Data Analyst.
-- AZ-900 — Azure Fundamentals.
-- DP-700 — Fabric Data Engineer Associate.
-- AZ-104 — Azure Administrator Associate.
-- GitHub Foundations / GitHub Certifications.
-
-### 🔵 2028 — Cloud e Engenharia de Dados Avançada
-
-**Cloud e Plataformas**
-
-- Microsoft Azure e arquitetura de soluções.
-- Google Cloud Platform.
-- AWS (conforme relevância profissional).
-- Microsoft Fabric e Databricks.
-- Snowflake e ambientes Lakehouse.
-
-**Engenharia de Dados Avançada**
-
-- Apache Kafka e processamento de dados em streaming.
+- Arquiteturas de dados em Cloud.
+- Databricks e Lakehouse.
+- Apache Kafka e processamento em streaming.
 - dbt e transformação de dados.
 - Apache Airflow e orquestração.
 - Terraform e Infrastructure as Code.
-- Kubernetes e containers.
-- Arquiteturas distribuídas e multicloud.
+- Arquiteturas distribuídas.
 
-**Certificações prioritárias**
-
-- AZ-305 — Azure Solutions Architect Expert.
-- Databricks Data Engineer Associate.
-- DP-600 — Fabric Analytics Engineer Associate.
-- Google Cloud Professional Data Engineer.
-- SnowPro Core.
-- dbt Certification.
-- Terraform Associate.
-- Confluent / Kafka.
-- CKA — Kubernetes.
-
-### 🟣 2029 — Arquitetura de Dados e Liderança Técnica
-
-**Arquitetura e Estratégia**
+### 🟢 2029 — Arquitetura de Dados e Liderança Técnica
 
 - Arquitetura corporativa de dados.
 - Data Mesh e Data Products.
+- Governança, qualidade e linhagem.
+- Segurança e otimização de custos.
 - System Design e sistemas distribuídos.
-- Governança, qualidade e linhagem de dados.
-- Segurança e arquitetura de dados.
-- FinOps e otimização de custos em Cloud.
+- Estratégia de dados e liderança técnica.
 - Inteligência Artificial aplicada a plataformas corporativas.
 
-**Liderança e Gestão**
+**Objetivo profissional:** consolidar minha atuação como Engenheiro de Dados, evoluindo progressivamente para Arquitetura de Dados e liderança técnica.
 
-- Estratégia e governança de dados.
-- Tomada de decisão arquitetural.
-- Liderança técnica e gestão de equipes.
-- Planejamento e evolução de plataformas de dados.
-- Documentação e padrões arquiteturais.
+---
 
-**Certificações e especializações**
+## 📊 Estatísticas do GitHub
 
-- CDMP — Certified Data Management Professional.
-- Databricks Data Engineer Professional.
-- Especializações em arquitetura, governança e gestão de dados.
+<div align="center">
 
-**Projeto de conclusão (Capstone)**
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=GiovanniMelo7&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true)
 
-Desenvolvimento de uma arquitetura corporativa de dados ponta a ponta, integrando Engenharia de Dados, Cloud, governança, segurança, processamento distribuído e Inteligência Artificial.
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=GiovanniMelo7&layout=compact&theme=tokyonight&hide_border=true)
 
-**Objetivo profissional:** consolidar minha atuação como Engenheiro de Dados, evoluindo progressivamente para Arquitetura de Dados e liderança técnica, com capacidade de projetar, implementar e orientar soluções modernas, escaláveis e governadas.
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=GiovanniMelo7&theme=tokyonight&hide_border=true)
+
+</div>
 
 ---
 
@@ -161,11 +188,11 @@ Desenvolvimento de uma arquitetura corporativa de dados ponta a ponta, integrand
 
 - **LinkedIn:** [linkedin.com/in/giovanni-melo-38719913b](https://www.linkedin.com/in/giovanni-melo-38719913b/)
 - **E-mail:** [giovannimelo97@hotmail.com](mailto:giovannimelo97@hotmail.com)
-- **Portfólio de BI:** [app.xperiun.com/in/giovannimelo](https://app.xperiun.com/in/giovannimelo)
+- **Portfólio:** [Xperiun — Giovanni Melo](https://app.xperiun.com/in/giovannimelo)
 - **GitHub:** [github.com/GiovanniMelo7](https://github.com/GiovanniMelo7)
 
 ---
 
 <p align="center">
-  <em>Aberto a trocar experiências sobre Engenharia de Dados, Microsoft Fabric, BI e arquitetura de dados.</em>
+  <em>Construindo conhecimento, desenvolvendo soluções e evoluindo continuamente na Engenharia de Dados.</em>
 </p>
