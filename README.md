@@ -187,7 +187,7 @@ Meu plano de desenvolvimento está estruturado em três grandes etapas:
 
 - **LinkedIn:** [linkedin.com/in/giovanni-melo-38719913b](https://www.linkedin.com/in/giovanni-melo-38719913b/)
 - **E-mail:** [giovannimelo97@hotmail.com](mailto:giovannimelo97@hotmail.com)
-- **Portfólio:** [Xperiun — Giovanni Melo](https://app.xperiun.com/in/giovannimelo)
+- **Portfólio:** [Xperiun — Giovanni Melo](https://app.xperiun.com/in/giovannimelo-2)
 - **GitHub:** [github.com/GiovanniMelo7](https://github.com/GiovanniMelo7)
 
 ---
